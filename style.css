@@ -144,3 +144,29 @@ footer {
   text-align: center;
   line-height: 1.7;
 }
+
+/* Service Cards */
+.fernwood-service-card {
+  background-color: #f5f1e8;
+  border: 1px solid #d5cbbb;
+  padding: 2rem;
+  border-radius: 4px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.fernwood-service-card .wp-block-buttons {
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.fernwood-service-card p {
+  margin-bottom: 0;
+}
+
+.fernwood-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(21, 42, 32, 0.12);
+}

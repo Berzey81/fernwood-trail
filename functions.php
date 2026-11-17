@@ -19,7 +19,7 @@ function fernwood_trail_register_menus() {
     register_nav_menus(
         array(
             'primary' => 'Primary Menu',
-        )
+            'footer' => 'Footer Menu'        )
     );
 }
 
