@@ -6,16 +6,18 @@ Description: A custom WordPress theme built for learning WordPress theme develop
 Version: 1.0
 */
 
+/* Base Styles */
 body {
-  background-color: #ede7dd;
-  color: #241f1a;
-  font-family: "Inter", sans-serif;
+  background-color: var(--wp--preset--color--stone);
+  color: var(--wp--preset--color--ink);
+  font-family: var(--wp--preset--font-family--body);
   margin: 0;
 }
 
+/* Header */
 header {
-  background-color: #1f3b2c;
-  color: #ede7dd;
+  background-color: var(--wp--preset--color--pine);
+  color: var(--wp--preset--color--stone);
   padding: 1.5rem 2rem;
   display: flex;
   align-items: center;
@@ -25,7 +27,7 @@ header {
 
 header h1 {
   margin: 0;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: var(--wp--preset--font-family--display);
   font-size: 1.75rem;
 }
 
@@ -39,21 +41,22 @@ header .menu {
 }
 
 header .menu a {
-  color: #ede7dd;
+  color: var(--wp--preset--color--stone);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--wp--preset--font-family--mono);
   font-size: 0.85rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
 
 header .menu a:hover {
-  color: #b08d57;
+  color: var(--wp--preset--color--brass);
 }
 
+/* Footer */
 footer {
-  background-color: #152a20;
-  color: #ede7dd;
+  background-color: var(--wp--preset--color--pine-deep);
+  color: var(--wp--preset--color--stone);
   padding: 2rem;
 }
 
@@ -67,16 +70,16 @@ footer .menu {
 }
 
 footer .menu a {
-  color: #ede7dd;
+  color: var(--wp--preset--color--stone);
   text-decoration: none;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--wp--preset--font-family--mono);
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 
 footer .menu a:hover {
-  color: #b08d57;
+  color: var(--wp--preset--color--brass);
 }
 
 footer p {
@@ -85,8 +88,8 @@ footer p {
 
 /* Buttons */
 .fernwood-hero .wp-block-button__link {
-  background-color: #b08d57;
-  color: #152a20;
+  background-color: var(--wp--preset--color--brass);
+  color: var(--wp--preset--color--pine-deep);
   padding: 0.75rem 1.5rem;
   text-decoration: none;
   font-weight: 600;
@@ -94,8 +97,8 @@ footer p {
 }
 
 .fernwood-hero .wp-block-button__link:hover {
-  background-color: #a64b3a;
-  color: #ede7dd;
+  background-color: var(--wp--preset--color--rust);
+  color: var(--wp--preset--color--stone);
 }
 
 .fernwood-hero .wp-block-buttons {
@@ -104,8 +107,8 @@ footer p {
 
 /* Hero */
 .fernwood-hero {
-  background-color: #1f3b2c;
-  color: #ede7dd;
+  background-color: var(--wp--preset--color--pine);
+  color: var(--wp--preset--color--stone);
   padding: 6rem 2rem;
   text-align: center;
 }
@@ -113,7 +116,7 @@ footer p {
 .fernwood-hero h1 {
   max-width: 900px;
   margin: 0 auto 1.5rem;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: var(--wp--preset--font-family--display);
   font-size: clamp(2.5rem, 6vw, 5rem);
   line-height: 1.05;
 }
@@ -152,13 +155,13 @@ footer p {
 
 /* Services Preview Section */
 .fernwood-services {
-  background-color: #ede7dd;
+  background-color: var(--wp--preset--color--stone);
   padding: 5rem 2rem;
 }
 
 .fernwood-services h2 {
-  color: #1f3b2c;
-  font-family: "Fraunces", Georgia, serif;
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
   font-size: clamp(2rem, 4vw, 3rem);
   text-align: center;
   margin-bottom: 1rem;
@@ -173,8 +176,8 @@ footer p {
 
 /* Service Cards */
 .fernwood-service-card {
-  background-color: #f5f1e8;
-  border: 1px solid #d5cbbb;
+  background-color: var(--wp--preset--color--cream);
+  border: 1px solid var(--wp--preset--color--stone-dim);
   padding: 2rem;
   border-radius: 4px;
   transition:
@@ -199,34 +202,36 @@ footer p {
 
 /* About Page - Introduction */
 .fernwood-about-intro {
-  background-color: #f5f1e8;
+  background-color: var(--wp--preset--color--cream);
   padding: 5rem 2rem;
   text-align: center;
 }
+
 .fernwood-about-intro h2 {
-  color: #1f3b2c;
-  font-family: "Fraunces", Georgia, serif;
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
   font-size: clamp(2rem, 4vw, 3rem);
   margin-bottom: 1.5rem;
 }
+
 .fernwood-about-intro p {
   max-width: 760px;
   margin: 0 auto 1.25rem;
-  color: #241f1a;
+  color: var(--wp--preset--color--ink);
   font-size: 1.05rem;
   line-height: 1.8;
 }
 
-/*About Page - Our Story*/
+/* About Page - Our Story */
 .fernwood-about-story {
-  background-color: #ede7dd;
+  background-color: var(--wp--preset--color--stone);
   padding: 5rem 2rem;
   text-align: center;
 }
 
 .fernwood-about-story h2 {
-  color: #1f3b2c;
-  font-family: "Fraunces", Georgia, serif;
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
   font-size: clamp(2rem, 4vw, 3rem);
   margin-bottom: 1.5rem;
 }
@@ -234,7 +239,41 @@ footer p {
 .fernwood-about-story p {
   max-width: 760px;
   margin: 0 auto 1.25rem;
-  color: #241f1a;
+  color: var(--wp--preset--color--ink);
   font-size: 1.05rem;
   line-height: 1.8;
+}
+
+/* About Page - Our Impact */
+.fernwood-about-impact {
+  background-color: var(--wp--preset--color--stone);
+  padding: 4rem 2rem;
+}
+
+.fernwood-about-impact-title {
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Services Page - Card Grid */
+.fernwood-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+}
+
+@media (max-width: 900px) {
+  .fernwood-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .fernwood-services-grid {
+    grid-template-columns: 1fr;
+  }
 }
