@@ -258,6 +258,28 @@ footer p {
   margin-bottom: 2rem;
 }
 
+/* Services Page - Introduction */
+.fernwood-services-intro {
+  background-color: var(--wp--preset--color--cream);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.fernwood-services-intro h2 {
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1.5rem;
+}
+
+.fernwood-services-intro p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--wp--preset--color--ink);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
 /* Services Page - Card Grid */
 .fernwood-services-grid {
   display: grid;
@@ -300,7 +322,7 @@ footer p {
   line-height: 1.8;
 }
 
-/*Contact Page - Details */
+/* Contact Page - Details */
 .fernwood-contact-details {
   background-color: var(--wp--preset--color--stone);
   padding: 2rem 2rem 3rem;
@@ -322,13 +344,21 @@ footer p {
   color: var(--wp--preset--color--rust);
 }
 
+.fernwood-contact-details h3 {
+  color: var(--wp--preset--color--pine);
+  font-family: var(--wp--preset--font-family--display);
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
 /* Contact Page - Closing Section */
 .fernwood-contact-closing {
   background-color: var(--wp--preset--color--pine-deep);
   color: var(--wp--preset--color--stone);
   padding: 3rem 2rem;
   text-align: center;
- }
+}
 
 .fernwood-contact-closing p {
   max-width: 760px;
@@ -336,12 +366,4 @@ footer p {
   color: var(--wp--preset--color--stone);
   font-size: 1.05rem;
   line-height: 1.8;
-}
-
-.fernwood-contact-details h3 {
-  color: var(--wp--preset--color--pine);
-  font-family: var(--wp--preset--font-family--display);
-  font-size: 1.5rem;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
 }
