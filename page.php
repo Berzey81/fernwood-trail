@@ -8,7 +8,7 @@
 
         <article>
 
-            <?php if ( ! is_front_page() && ! is_page( 'about' ) && ! is_page( 'services' ) ) : ?>
+            <?php if ( ! is_front_page() && ! is_page( 'about' ) && ! is_page( 'services' ) && ! is_page( 'contact' ) ) : ?>
                 <h1><?php the_title(); ?></h1>
             <?php endif; ?>
 
