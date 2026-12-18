@@ -367,3 +367,24 @@ footer p {
   font-size: 1.05rem;
   line-height: 1.8;
 }
+
+/* Explore Hikes Page - Intro */
+.fernwood-hikes-intro {
+  background-color: var(--wp--preset--color--cream);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.fernwood-hikes-intro h2 {
+  font-family: var(--wp--preset--font-family--display);
+  color: var(--wp--preset--color--pine);
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.fernwood-hikes-intro p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--wp--preset--color--ink);
+  line-height: 1.8;
+}
